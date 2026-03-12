@@ -1,0 +1,34 @@
+<resources>
+    <!-- Base application theme – shadcn neutral style -->
+    <style name="Base.Theme.Lab6" parent="Theme.Material3.DayNight">
+        <item name="colorPrimary">@color/shadcn_primary</item>
+        <item name="colorPrimaryDark">@color/shadcn_foreground</item>
+        <item name="colorOnPrimary">@color/shadcn_primary_foreground</item>
+        <item name="colorSurface">@color/shadcn_background</item>
+        <item name="colorOnSurface">@color/shadcn_foreground</item>
+        <item name="android:windowBackground">@color/shadcn_background</item>
+        <item name="actionBarStyle">@style/AppActionBar</item>
+        <item name="popupMenuStyle">@style/Widget.App.PopupMenu</item>
+        <item name="android:contextPopupMenuStyle">@style/Widget.App.PopupMenu</item>
+    </style>
+
+    <style name="Theme.Lab6" parent="Base.Theme.Lab6" />
+
+    <!-- Popup &amp; context menu – neutral shadcn style -->
+    <style name="Widget.App.PopupMenu" parent="Widget.Material3.PopupMenu">
+        <item name="android:popupBackground">@color/shadcn_background</item>
+        <item name="android:textColor">@color/shadcn_foreground</item>
+    </style>
+
+    <style name="AppActionBar" parent="Widget.Material3.ActionBar.Solid">
+        <item name="background">@color/shadcn_background</item>
+        <item name="titleTextStyle">@style/AppActionBarTitle</item>
+        <item name="android:elevation">0dp</item>
+    </style>
+
+    <style name="AppActionBarTitle" parent="TextAppearance.Widget.AppCompat.Toolbar.Title">
+        <item name="android:textColor">@color/shadcn_foreground</item>
+        <item name="android:textSize">16sp</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+</resources>

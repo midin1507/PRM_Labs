@@ -1,0 +1,16 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Dark theme — shadcn/ui zinc palette (values-night/colors.xml overrides) -->
+    <style name="Base.Theme.Lab14" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/shadcn_primary</item>
+        <item name="colorOnPrimary">@color/shadcn_primary_foreground</item>
+        <item name="colorPrimaryContainer">@color/shadcn_secondary</item>
+        <item name="colorOnPrimaryContainer">@color/shadcn_secondary_foreground</item>
+        <item name="colorSurface">@color/shadcn_card</item>
+        <item name="colorOnSurface">@color/shadcn_foreground</item>
+        <item name="colorSurfaceVariant">@color/shadcn_secondary</item>
+        <item name="colorOnSurfaceVariant">@color/shadcn_muted_foreground</item>
+        <item name="colorOutline">@color/shadcn_border</item>
+        <item name="android:colorBackground">@color/shadcn_background</item>
+        <item name="colorOnBackground">@color/shadcn_foreground</item>
+    </style>
+</resources>

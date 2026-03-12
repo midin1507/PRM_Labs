@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">Lab10</string>
+    <string name="btn_save_text">Save changes</string>
+    <string name="title_people">People</string>
+    <string name="title_edit_person">Edit Person</string>
+    <string name="title_add_person">Add Person</string>
+    <string name="add_person">Add Person</string>
+    <string name="hint_first_name">First name</string>
+    <string name="hint_last_name">Last name</string>
+    <string name="label_person_info">Person information</string>
+    <string name="label_person_info_desc">Enter the first and last name of the person.</string>
+    <string name="delete_person">Delete person</string>
+</resources>

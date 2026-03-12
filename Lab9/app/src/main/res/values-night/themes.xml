@@ -1,0 +1,13 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Force light theme for shadcn-like design -->
+    <style name="Base.Theme.Lab9" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">@color/primary</item>
+        <item name="colorOnPrimary">@color/primary_foreground</item>
+        <item name="colorSurface">@color/surface</item>
+        <item name="colorOnSurface">@color/foreground</item>
+        <item name="colorOutline">@color/border</item>
+        <item name="android:colorBackground">@color/background</item>
+        <item name="android:windowBackground">@color/background</item>
+        <item name="materialAlertDialogTheme">@style/ThemeOverlay.Lab9.MaterialAlertDialog</item>
+    </style>
+</resources>

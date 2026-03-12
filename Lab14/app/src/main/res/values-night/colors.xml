@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- shadcn/ui zinc palette — dark mode -->
+    <color name="shadcn_background">#09090B</color>
+    <color name="shadcn_foreground">#FAFAFA</color>
+    <color name="shadcn_card">#0C0C0F</color>
+    <color name="shadcn_border">#27272A</color>
+    <color name="shadcn_primary">#FAFAFA</color>
+    <color name="shadcn_primary_foreground">#18181B</color>
+    <color name="shadcn_secondary">#27272A</color>
+    <color name="shadcn_secondary_foreground">#FAFAFA</color>
+    <color name="shadcn_muted_foreground">#A1A1AA</color>
+    <color name="shadcn_destructive">#7F1D1D</color>
+</resources>

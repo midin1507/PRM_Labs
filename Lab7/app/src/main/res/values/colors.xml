@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- shadcn/ui — Zinc palette -->
+    <color name="zinc_50">#FAFAFA</color>
+    <color name="zinc_100">#F4F4F5</color>
+    <color name="zinc_200">#E4E4E7</color>
+    <color name="zinc_300">#D4D4D8</color>
+    <color name="zinc_400">#A1A1AA</color>
+    <color name="zinc_500">#71717A</color>
+    <color name="zinc_600">#52525B</color>
+    <color name="zinc_700">#3F3F46</color>
+    <color name="zinc_800">#27272A</color>
+    <color name="zinc_900">#18181B</color>
+    <color name="zinc_950">#09090B</color>
+
+    <!-- Semantic — Light mode -->
+    <color name="background">#FAFAFA</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="card_bg">#FFFFFF</color>
+    <color name="border">#E4E4E7</color>
+    <color name="muted">#F4F4F5</color>
+    <color name="muted_foreground">#71717A</color>
+
+    <!-- Text -->
+    <color name="text_primary">#09090B</color>
+    <color name="text_secondary">#71717A</color>
+    <color name="text_on_primary">#FFFFFF</color>
+
+    <!-- Primary (black) -->
+    <color name="primary">#18181B</color>
+    <color name="primary_dark">#09090B</color>
+    <color name="primary_light">#3F3F46</color>
+    <color name="accent">#18181B</color>
+
+    <!-- Button -->
+    <color name="btn_primary">#18181B</color>
+    <color name="btn_ripple">#3F3F46</color>
+
+    <!-- Status -->
+    <color name="granted_green">#16A34A</color>
+    <color name="denied_red">#DC2626</color>
+    <color name="granted_bg">#F0FDF4</color>
+    <color name="denied_bg">#FEF2F2</color>
+    <color name="granted_border">#BBF7D0</color>
+    <color name="denied_border">#FECACA</color>
+
+    <!-- Navigation tab -->
+    <color name="nav_selected">#18181B</color>
+    <color name="nav_active_text">#FFFFFF</color>
+    <color name="nav_unselected">#71717A</color>
+    <color name="nav_background">#FFFFFF</color>
+</resources>

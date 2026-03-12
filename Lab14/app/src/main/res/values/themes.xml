@@ -1,0 +1,40 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme — shadcn/ui zinc design language -->
+    <style name="Base.Theme.Lab14" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Primary (zinc-900 in light / zinc-50 in dark) -->
+        <item name="colorPrimary">@color/shadcn_primary</item>
+        <item name="colorOnPrimary">@color/shadcn_primary_foreground</item>
+        <item name="colorPrimaryContainer">@color/shadcn_secondary</item>
+        <item name="colorOnPrimaryContainer">@color/shadcn_secondary_foreground</item>
+        <!-- Surface / card -->
+        <item name="colorSurface">@color/shadcn_card</item>
+        <item name="colorOnSurface">@color/shadcn_foreground</item>
+        <item name="colorSurfaceVariant">@color/shadcn_secondary</item>
+        <item name="colorOnSurfaceVariant">@color/shadcn_muted_foreground</item>
+        <!-- Border / outline -->
+        <item name="colorOutline">@color/shadcn_border</item>
+        <!-- Page background -->
+        <item name="android:colorBackground">@color/shadcn_background</item>
+        <item name="colorOnBackground">@color/shadcn_foreground</item>
+    </style>
+
+    <style name="Theme.Lab14" parent="Base.Theme.Lab14" />
+
+    <!-- Map type text buttons — shadcn ghost/text variant -->
+    <style name="Widget.Lab14.Button.MapType" parent="Widget.Material3.Button.TextButton">
+        <item name="android:textColor">?attr/colorOnSurface</item>
+        <item name="android:paddingStart">14dp</item>
+        <item name="android:paddingEnd">14dp</item>
+        <item name="android:insetTop">0dp</item>
+        <item name="android:insetBottom">0dp</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+        <item name="rippleColor">?attr/colorSurfaceVariant</item>
+    </style>
+
+    <!-- Primary FAB — zinc-900 filled -->
+    <style name="Widget.Lab14.FAB" parent="Widget.Material3.FloatingActionButton.Primary">
+        <item name="backgroundTint">@color/shadcn_primary</item>
+        <item name="tint">@color/shadcn_primary_foreground</item>
+        <item name="elevation">3dp</item>
+    </style>
+</resources>

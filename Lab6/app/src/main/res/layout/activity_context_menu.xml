@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/layout_context"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="24dp"
+    android:background="#FFFFFF">
+
+    <!-- Page header -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/btn_bai3"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:textColor="#09090B"
+        android:fontFamily="sans-serif"
+        android:layout_marginTop="8dp"
+        android:layout_marginBottom="4dp" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/hint_context_menu"
+        android:textSize="14sp"
+        android:textColor="#71717A"
+        android:layout_marginBottom="24dp" />
+
+    <!-- Separator -->
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:background="#E4E4E7"
+        android:layout_marginBottom="24dp" />
+
+    <Button
+        android:id="@+id/btn_chon_mau"
+        android:layout_width="wrap_content"
+        android:layout_height="40dp"
+        android:text="@string/btn_chon_mau"
+        android:background="@drawable/btn_outline"
+        android:textColor="#FAFAFA"
+        android:textSize="14sp"
+        android:textAllCaps="false"
+        android:paddingHorizontal="16dp"
+        android:fontFamily="sans-serif"
+        android:longClickable="true" />
+
+</LinearLayout>

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/popup_them"
+        android:title="@string/popup_them" />
+
+    <item
+        android:id="@+id/popup_sua"
+        android:title="@string/popup_sua" />
+
+    <item
+        android:id="@+id/popup_xoa"
+        android:title="@string/popup_xoa" />
+
+</menu>
+

@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">Lab8_Notifications</string>
+    <string name="btn_send_notification">SEND NOTIFICATION</string>
+    <string name="channel_id">lab8_channel</string>
+    <string name="channel_name">Lab8 Notifications</string>
+    <string name="notification_title">Title push notification</string>
+    <string name="notification_message">Message push notification</string>
+    <string name="ex1_title">Bài 1 – Basic Notification</string>
+    <string name="ex2_title">Bài 2 – Colored Notification</string>
+    <string name="ex3_title">Bài 3 – Multiple Notifications</string>
+    <string name="btn_prev">← PREV</string>
+    <string name="btn_next">NEXT →</string>
+    <string name="home_title">Lab 8: Notifications</string>
+    <string name="home_subtitle">Select an exercise to get started</string>
+    <string name="btn_ex1">Bài 1</string>
+    <string name="btn_ex2">Bài 2</string>
+    <string name="btn_ex3">Bài 3</string>
+</resources>

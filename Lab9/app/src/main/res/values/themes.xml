@@ -1,0 +1,70 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.Lab9" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">@color/primary</item>
+        <item name="colorOnPrimary">@color/primary_foreground</item>
+        <item name="colorPrimaryContainer">@color/zinc_100</item>
+        <item name="colorOnPrimaryContainer">@color/zinc_900</item>
+        <item name="colorSurface">@color/surface</item>
+        <item name="colorOnSurface">@color/foreground</item>
+        <item name="colorSurfaceVariant">@color/zinc_100</item>
+        <item name="colorOnSurfaceVariant">@color/zinc_500</item>
+        <item name="colorOutline">@color/border</item>
+        <item name="android:colorBackground">@color/background</item>
+        <item name="android:windowBackground">@color/background</item>
+        <item name="materialAlertDialogTheme">@style/ThemeOverlay.Lab9.MaterialAlertDialog</item>
+    </style>
+
+    <style name="Theme.Lab9" parent="Base.Theme.Lab9" />
+
+    <!-- shadcn-like AlertDialog -->
+    <style name="ThemeOverlay.Lab9.MaterialAlertDialog" parent="ThemeOverlay.Material3.MaterialAlertDialog">
+        <item name="shapeAppearanceOverlay">@style/ShapeAppearance.Lab9.Dialog</item>
+        <item name="android:backgroundDimAmount">0.4</item>
+    </style>
+
+    <style name="ShapeAppearance.Lab9.Dialog" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">16dp</item>
+    </style>
+
+    <!-- shadcn Toolbar style -->
+    <style name="Widget.Lab9.Toolbar" parent="Widget.Material3.Toolbar">
+        <item name="android:background">@color/surface</item>
+        <item name="android:elevation">0dp</item>
+    </style>
+
+    <!-- shadcn card shape -->
+    <style name="ShapeAppearance.Lab9.Card" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">12dp</item>
+    </style>
+
+    <!-- Dialog title text -->
+    <style name="TextAppearance.Lab9.DialogTitle" parent="TextAppearance.Material3.HeadlineSmall">
+        <item name="android:textColor">@color/foreground</item>
+        <item name="android:textSize">18sp</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+    </style>
+
+    <!-- Destructive button style -->
+    <style name="Widget.Lab9.Button.Destructive" parent="Widget.Material3.Button">
+        <item name="backgroundTint">@color/destructive</item>
+        <item name="android:textColor">@color/destructive_foreground</item>
+        <item name="cornerRadius">8dp</item>
+    </style>
+
+    <!-- Outlined button style (secondary/cancel) -->
+    <style name="Widget.Lab9.Button.Outlined" parent="Widget.Material3.Button.OutlinedButton">
+        <item name="android:textColor">@color/foreground</item>
+        <item name="strokeColor">@color/border</item>
+        <item name="cornerRadius">8dp</item>
+    </style>
+
+    <!-- Primary button style -->
+    <style name="Widget.Lab9.Button.Primary" parent="Widget.Material3.Button">
+        <item name="backgroundTint">@color/primary</item>
+        <item name="android:textColor">@color/primary_foreground</item>
+        <item name="cornerRadius">8dp</item>
+    </style>
+</resources>

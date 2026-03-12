@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Base -->
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- shadcn/ui neutral tokens -->
+    <color name="shadcn_background">#FFFFFF</color>
+    <color name="shadcn_foreground">#09090B</color>
+    <color name="shadcn_muted">#F4F4F5</color>
+    <color name="shadcn_muted_foreground">#71717A</color>
+    <color name="shadcn_border">#E4E4E7</color>
+    <color name="shadcn_primary">#18181B</color>
+    <color name="shadcn_primary_foreground">#FAFAFA</color>
+    <color name="shadcn_card">#FFFFFF</color>
+    <color name="shadcn_destructive">#EF4444</color>
+
+    <!-- Legacy aliases (kept for compatibility) -->
+    <color name="purple_primary">#18181B</color>
+    <color name="purple_dark">#09090B</color>
+    <color name="bg_light">#FFFFFF</color>
+</resources>

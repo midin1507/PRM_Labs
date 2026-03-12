@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/ctx_mau_vang"
+        android:title="@string/ctx_mau_vang" />
+
+    <item
+        android:id="@+id/ctx_mau_do"
+        android:title="@string/ctx_mau_do" />
+
+    <item
+        android:id="@+id/ctx_mau_xanh"
+        android:title="@string/ctx_mau_xanh" />
+
+</menu>
+

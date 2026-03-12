@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Base -->
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- shadcn/ui – zinc palette -->
+    <color name="background">#FAFAFA</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="border">#E4E4E7</color>
+
+    <!-- Text -->
+    <color name="foreground">#18181B</color>
+    <color name="muted_foreground">#71717A</color>
+    <color name="placeholder">#A1A1AA</color>
+
+    <!-- Muted/secondary surfaces -->
+    <color name="muted">#F4F4F5</color>
+    <color name="accent">#F4F4F5</color>
+    <color name="accent_foreground">#18181B</color>
+
+    <!-- Primary (button) -->
+    <color name="primary">#18181B</color>
+    <color name="primary_foreground">#FAFAFA</color>
+
+    <!-- Secondary button -->
+    <color name="secondary">#F4F4F5</color>
+    <color name="secondary_foreground">#18181B</color>
+
+    <!-- Destructive -->
+    <color name="destructive">#EF4444</color>
+
+    <!-- Legacy aliases (kept for compatibility) -->
+    <color name="ex1_color">#18181B</color>
+    <color name="ex2_color">#18181B</color>
+    <color name="ex3_color">#18181B</color>
+    <color name="purple_primary">#18181B</color>
+    <color name="purple_dark">#09090B</color>
+    <color name="teal_accent">#52525B</color>
+    <color name="colorAccent">#52525B</color>
+    <color name="card_bg">#FFFFFF</color>
+    <color name="text_dark">#18181B</color>
+    <color name="text_secondary">#71717A</color>
+</resources>

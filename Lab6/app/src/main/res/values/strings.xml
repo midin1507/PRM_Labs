@@ -1,0 +1,31 @@
+<resources>
+    <string name="app_name">Lab6 - Menu</string>
+
+    <!-- Main -->
+    <string name="btn_bai1">Bài 1: Option Menu</string>
+    <string name="btn_bai2">Bài 2: Popup Menu</string>
+    <string name="btn_bai3">Bài 3: Context Menu</string>
+
+    <!-- Bai 1 -->
+    <string name="menu_share">Share</string>
+    <string name="menu_search">Search</string>
+    <string name="menu_context">Context</string>
+    <string name="menu_email">Email</string>
+    <string name="menu_phone">Phone</string>
+
+    <string name="hint_option_menu">Nhấn vào biểu tượng &#8942; ở góc phải trên để xem menu</string>
+
+    <!-- Bai 2 -->
+    <string name="btn_popup_menu">Popup menu</string>
+    <string name="btn_menu_them">Thêm</string>
+    <string name="popup_them">Thêm</string>
+    <string name="popup_sua">Sửa</string>
+    <string name="popup_xoa">Xóa</string>
+
+    <!-- Bai 3 -->
+    <string name="btn_chon_mau">Chọn màu</string>
+    <string name="hint_context_menu">Nhấn vào nút để chọn màu nền.</string>
+    <string name="ctx_mau_vang">Màu vàng</string>
+    <string name="ctx_mau_do">Màu đỏ</string>
+    <string name="ctx_mau_xanh">Màu xanh</string>
+</resources>

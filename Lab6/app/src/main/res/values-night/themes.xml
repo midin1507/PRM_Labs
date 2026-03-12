@@ -1,0 +1,8 @@
+<resources>
+    <!-- Night theme –– keep same neutral style -->
+    <style name="Base.Theme.Lab6" parent="Theme.Material3.DayNight">
+        <item name="colorPrimary">@color/shadcn_primary</item>
+        <item name="colorPrimaryDark">@color/shadcn_foreground</item>
+        <item name="colorOnPrimary">@color/shadcn_primary_foreground</item>
+    </style>
+</resources>

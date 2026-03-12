@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- shadcn dark — zinc dark palette -->
+    <color name="background">#09090B</color>
+    <color name="surface">#18181B</color>
+    <color name="card_bg">#1C1C1F</color>
+    <color name="border">#27272A</color>
+    <color name="muted">#27272A</color>
+    <color name="muted_foreground">#71717A</color>
+
+    <!-- Text -->
+    <color name="text_primary">#FAFAFA</color>
+    <color name="text_secondary">#A1A1AA</color>
+    <color name="text_on_primary">#09090B</color>
+
+    <!-- Primary (white in dark mode) -->
+    <color name="primary">#FAFAFA</color>
+    <color name="primary_dark">#E4E4E7</color>
+    <color name="primary_light">#D4D4D8</color>
+    <color name="accent">#FAFAFA</color>
+
+    <!-- Button — white fill in dark mode -->
+    <color name="btn_primary">#FAFAFA</color>
+    <color name="btn_ripple">#E4E4E7</color>
+
+    <!-- Status -->
+    <color name="granted_green">#4ADE80</color>
+    <color name="denied_red">#F87171</color>
+    <color name="granted_bg">#052E16</color>
+    <color name="denied_bg">#450A0A</color>
+    <color name="granted_border">#166534</color>
+    <color name="denied_border">#7F1D1D</color>
+
+    <!-- Navigation -->
+    <color name="nav_selected">#FAFAFA</color>
+    <color name="nav_active_text">#09090B</color>
+    <color name="nav_unselected">#71717A</color>
+    <color name="nav_background">#18181B</color>
+</resources>

@@ -1,0 +1,29 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme – shadcn neutral -->
+    <style name="Base.Theme.Lab8" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">@color/primary</item>
+        <item name="colorOnPrimary">@color/primary_foreground</item>
+        <item name="colorPrimaryContainer">@color/muted</item>
+        <item name="colorOnPrimaryContainer">@color/foreground</item>
+        <item name="colorSurface">@color/surface</item>
+        <item name="colorOnSurface">@color/foreground</item>
+        <item name="colorOutline">@color/border</item>
+        <item name="android:windowBackground">@color/background</item>
+        <item name="android:statusBarColor">@color/surface</item>
+        <item name="android:windowLightStatusBar" tools:targetApi="m">true</item>
+    </style>
+
+    <style name="Theme.Lab8" parent="Base.Theme.Lab8" />
+
+    <!-- Nav button style – outlined -->
+    <style name="NavButton" parent="Widget.MaterialComponents.Button.OutlinedButton">
+        <item name="android:layout_width">0dp</item>
+        <item name="android:layout_height">40dp</item>
+        <item name="android:layout_weight">1</item>
+        <item name="android:textColor">@color/foreground</item>
+        <item name="strokeColor">@color/border</item>
+        <item name="android:layout_margin">4dp</item>
+        <item name="android:textSize">12sp</item>
+        <item name="cornerRadius">6dp</item>
+    </style>
+</resources>

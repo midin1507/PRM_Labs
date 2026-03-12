@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "722926339607",
+    "project_id": "prm-mobile-9585d",
+    "storage_bucket": "prm-mobile-9585d.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:722926339607:android:81fcb095cd3e1c639a7e52",
+        "android_client_info": {
+          "package_name": "com.example.lab13"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAVxA_LmvB3e6Mq1FkIgeO5xOg6Eiyc5H4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

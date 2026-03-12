@@ -1,0 +1,12 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Dark theme – shadcn dark palette -->
+    <style name="Base.Theme.Lab8" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="colorPrimary">@color/primary_foreground</item>
+        <item name="colorOnPrimary">@color/primary</item>
+        <item name="colorSurface">#18181B</item>
+        <item name="colorOnSurface">#FAFAFA</item>
+        <item name="android:windowBackground">#09090B</item>
+        <item name="android:statusBarColor">#18181B</item>
+        <item name="android:windowLightStatusBar" tools:targetApi="m">false</item>
+    </style>
+</resources>
